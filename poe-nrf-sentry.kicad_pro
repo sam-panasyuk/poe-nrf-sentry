@@ -32,7 +32,7 @@
         "fab_text_size_v": 1.0,
         "fab_text_thickness": 0.15,
         "fab_text_upright": false,
-        "other_line_width": 0.15,
+        "other_line_width": 2.0,
         "other_text_italic": false,
         "other_text_size_h": 1.0,
         "other_text_size_v": 1.0,
@@ -64,7 +64,7 @@
           "min_island_area": 9.99999999996,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -1700,7 +1700,7 @@
       "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Value"
+      "sort_field": "Reference"
     },
     "bus_aliases": {
       "DIFF": [
@@ -1762,6 +1762,24 @@
         "RS232_DTR",
         "RS232_RTS"
       ],
+      "RMII": [
+        "REFCLK_OUT",
+        "TXEN",
+        "TXD[0..1]",
+        "RXDV",
+        "RXD[0..1]",
+        "TXER",
+        "RXER"
+      ],
+      "SOC_CTRL": [
+        "SOC_RST_N",
+        "SOC_READY",
+        "GPIO",
+        "ADAPTER_ID",
+        "SW_RST_N",
+        "SW_INT_N",
+        "NRF_RST_N"
+      ],
       "SW_CTRL": [
         "~{PWRD}",
         "~{INT}",
@@ -1821,7 +1839,7 @@
         "uuid": "b1cff413-89c4-4f13-9638-ac703f47b9c7"
       }
     ],
-    "used_designators": "#PWR228-230,R97-99,U8",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

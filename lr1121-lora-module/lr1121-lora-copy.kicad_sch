@@ -13630,7 +13630,7 @@
 				)
 			)
 		)
-		(property "JLCPN" ""
+		(property "JLCPN" "C3173357"
 			(at 359.41 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -17984,7 +17984,7 @@
 				)
 			)
 		)
-		(property "JLCPN" ""
+		(property "JLCPN" "C3173357"
 			(at 293.37 191.77 0)
 			(hide yes)
 			(show_name no)
