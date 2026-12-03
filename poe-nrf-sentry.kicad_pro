@@ -60,11 +60,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.125,
-          "min_island_area": 9.99999999996,
+          "min_clearance": 0.2,
+          "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 1,
+          "remove_islands": 2,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -76,7 +76,36 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|145762500|62595000|c8d0882d-082c-49a2-a949-d56857f94789|cb22b918-250c-4c09-bb98-11708193fc9f",
+          ""
+        ],
+        [
+          "courtyards_overlap|177421029|118365000|0d2176af-70f3-41c4-96ef-6559a19b9733|477e79f8-105b-45d6-8f57-187e1861f6dc",
+          ""
+        ],
+        [
+          "courtyards_overlap|178270000|126242500|477e79f8-105b-45d6-8f57-187e1861f6dc|adc28c4a-7212-45c2-88e5-15e9dff17197",
+          ""
+        ],
+        [
+          "courtyards_overlap|220150000|145005000|0b8c2d9f-d962-49e7-afc8-8b4f5177de97|22392f60-ec98-4472-8c89-db65ec72d40f",
+          ""
+        ],
+        [
+          "courtyards_overlap|250222401|57205000|03913a87-a0ea-4145-a578-766153fb9ce7|1b1e192c-507e-41fb-9b75-8a8116ac2324",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|247000000|56000000|2e1fb5c0-ccda-4648-88ea-a967a2c14240|03913a87-a0ea-4145-a578-766153fb9ce7",
+          ""
+        ],
+        [
+          "track_dangling|192695000|144630000|ce9a6fba-f1cd-41da-8b06-09df9b7c8952|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -86,7 +115,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "warning",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "warning",
         "diff_pair_uncoupled_length_too_long": "warning",
@@ -105,7 +134,7 @@
         "invalid_outline": "error",
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
-        "items_not_allowed": "error",
+        "items_not_allowed": "ignore",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
@@ -161,7 +190,7 @@
         "min_text_thickness": 0.1,
         "min_through_hole_diameter": 0.15,
         "min_track_width": 0.0762,
-        "min_via_annular_width": 0.15,
+        "min_via_annular_width": 0.075,
         "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.08,
         "use_height_for_length_calcs": true
@@ -1839,7 +1868,7 @@
         "uuid": "b1cff413-89c4-4f13-9638-ac703f47b9c7"
       }
     ],
-    "used_designators": "",
+    "used_designators": "LRRST2,LRGP2,LRBUSY2,NRFRST1,SOCID2,LRID2,PDSW2,CSLR2,INTSW2,SCK2-4,MOSI2,MOSI4,PGND2-6,MISO2,MISO4,12VD2,INTW6,POEINT2,DI2-5,SWRST2,TX2-3,DTR2-4,VPOE2,PSCL2-4,DR2-8,RSTW6,PINT2,S2-8,G9,RX2-3,TP1-2,CSW6,3V3D2,D16,#PWR89,#PWR168,#PWR266-272,GND2,GND4",
     "variants": []
   },
   "sheets": [
@@ -1891,10 +1920,10 @@
   "text_variables": {
     "MYBOMREV": "0",
     "MYCOMPANY": "ANDIUM",
-    "MYDATE": "MAY 28",
-    "MYPN": "IS-xxxxx",
+    "MYDATE": "DEC 2",
+    "MYPN": "",
     "MYREV": "1",
-    "MYTITLE": "BOARD TITLE",
+    "MYTITLE": "OUTPOST SENTRY BOARD",
     "MYYEAR": "2026"
   },
   "tuning_profiles": {

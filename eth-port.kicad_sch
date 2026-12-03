@@ -3722,8 +3722,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "GND"
-			(at 103.886 115.062 90)
+		(property "Value" "PGND"
+			(at 109.474 133.858 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3731,7 +3731,7 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify left bottom)
+				(justify right bottom)
 			)
 		)
 		(property "Footprint" ""
@@ -4056,8 +4056,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "GND"
-			(at 103.886 134.112 90)
+		(property "Value" "PGND"
+			(at 109.474 114.808 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4065,7 +4065,7 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
-				(justify left bottom)
+				(justify right bottom)
 			)
 		)
 		(property "Footprint" ""

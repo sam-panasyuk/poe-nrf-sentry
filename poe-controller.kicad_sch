@@ -1498,6 +1498,162 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "andium-connectors:TP_1.5MM_0.7MM_TH"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP 1.5mm"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TP_1.5MM_0.7MM_TH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Substitute" "ASK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPN" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Verified" "NO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP_1.5MM_0.7MM_TH_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TP_1.5MM_0.7MM_TH_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "andium-connectors:TP_1MM_0.5MM_TH"
 			(pin_numbers
 				(hide yes)
@@ -1633,6 +1789,162 @@
 				)
 			)
 			(symbol "TP_1MM_0.5MM_TH_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "andium-connectors:TP_2.5MM_1.2MM_TH"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP 2.5mm"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "andium-connectors:TestPoint_THTPad_D2.5mm_Drill1.2mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TP_2.5MM_1.2MM_TH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Substitute" "ASK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPN" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Verified" "NO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP_2.5MM_1.2MM_TH_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TP_2.5MM_1.2MM_TH_1_1"
 				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
@@ -7872,6 +8184,12 @@
 		(uuid "fbdbcf94-b59f-4533-8dee-7bdb4061d0f8")
 	)
 	(junction
+		(at 318.77 227.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0162c492-2b66-49f9-8d89-d90b588a446b")
+	)
+	(junction
 		(at 383.54 297.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7968,6 +8286,12 @@
 		(uuid "2950c5d9-d17a-4b27-9033-1979d374a168")
 	)
 	(junction
+		(at 326.39 210.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b99ca79-8a2f-472c-8aae-cf0ac7598428")
+	)
+	(junction
 		(at 393.7 271.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8010,6 +8334,12 @@
 		(uuid "461ea30a-feae-4e48-a75c-d2e7c3803de5")
 	)
 	(junction
+		(at 318.77 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b250c83-ddf1-4315-9321-1eb8f2409ff0")
+	)
+	(junction
 		(at 393.7 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8032,6 +8362,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "520a06cf-1316-4799-a32c-0c79274cba91")
+	)
+	(junction
+		(at 318.77 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54019308-c2c6-4073-91c4-14eec4d08525")
 	)
 	(junction
 		(at 317.5 111.76)
@@ -8070,6 +8406,24 @@
 		(uuid "5be61249-9c4d-4d2c-9c6d-05f94afebda3")
 	)
 	(junction
+		(at 321.31 313.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bfe3440-c422-4ecd-8cd0-f4bbd551e20d")
+	)
+	(junction
+		(at 321.31 234.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f2a30d6-4325-440b-983a-fb8892a8e0bd")
+	)
+	(junction
+		(at 321.31 318.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60668e4d-4e93-453e-bc24-d1aaa08df3fd")
+	)
+	(junction
 		(at 204.47 218.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8080,6 +8434,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6aabfde7-415b-4827-8cfb-5cea9d7c5af7")
+	)
+	(junction
+		(at 321.31 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b87456e-453b-4527-ac40-7be2a019df15")
 	)
 	(junction
 		(at 349.25 252.73)
@@ -8142,6 +8502,12 @@
 		(uuid "7f7dbfa6-b23b-429b-9e50-27d15f7b3b67")
 	)
 	(junction
+		(at 318.77 311.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "835d7015-1f13-477f-b666-cadcbfd83a2b")
+	)
+	(junction
 		(at 393.7 314.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8202,6 +8568,12 @@
 		(uuid "8e53c6c6-f816-403d-a131-321dc745044e")
 	)
 	(junction
+		(at 318.77 267.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8eec7167-c673-446d-ba08-8255a97892c9")
+	)
+	(junction
 		(at 349.25 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8236,6 +8608,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9664fbfa-f775-4a8b-ab57-34ff19391b8b")
+	)
+	(junction
+		(at 199.39 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96eefee2-0983-45a9-a492-fa6c2aa1fff0")
+	)
+	(junction
+		(at 199.39 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97815695-5037-4550-ac53-669ebdca320a")
 	)
 	(junction
 		(at 231.14 158.75)
@@ -8310,6 +8694,12 @@
 		(uuid "abbe38cf-d4c3-45da-ab35-e6575d210396")
 	)
 	(junction
+		(at 318.77 321.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad08e65f-1efa-4e67-a8b9-272e0f93fe26")
+	)
+	(junction
 		(at 383.54 280.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8322,10 +8712,28 @@
 		(uuid "b27cf80a-0613-48d6-920c-f5ad4c32bf3c")
 	)
 	(junction
+		(at 321.31 229.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2e5c05b-9908-4cbc-a1cc-43086c827967")
+	)
+	(junction
+		(at 318.77 278.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b385fad5-ba27-438b-8c69-8083fb430876")
+	)
+	(junction
 		(at 393.7 336.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b41fbdb4-73f7-4ae7-8db1-242d7b27130c")
+	)
+	(junction
+		(at 370.84 336.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b54ffc93-0e37-4c2c-8956-88524458545f")
 	)
 	(junction
 		(at 383.54 336.55)
@@ -8370,10 +8778,22 @@
 		(uuid "c1ef1afd-9bd4-4a30-832a-3aa89cebbab1")
 	)
 	(junction
+		(at 321.31 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c33f71d4-17e9-43ae-aad5-32581c2b52e9")
+	)
+	(junction
 		(at 328.93 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c62633c0-2ba0-4eed-9f14-5df9baac2363")
+	)
+	(junction
+		(at 370.84 293.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8565ab8-e3ab-4018-b685-e8874f2baed7")
 	)
 	(junction
 		(at 383.54 316.23)
@@ -8412,10 +8832,40 @@
 		(uuid "d3e147db-1cc7-41bd-82ad-797b8b3afdbe")
 	)
 	(junction
+		(at 326.39 252.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5831ed6-3ef9-4c5e-91ea-1fde231fb642")
+	)
+	(junction
 		(at 256.54 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7a407a1-4d7c-4d1c-ba33-e4ad254ca39a")
+	)
+	(junction
+		(at 318.77 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7d95c9f-13be-4f87-a263-1ccf4781fbdf")
+	)
+	(junction
+		(at 326.39 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d96f8663-a814-4802-ad37-1ec6e37395d6")
+	)
+	(junction
+		(at 321.31 270.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da4c8621-abea-49c1-9743-474421404a61")
+	)
+	(junction
+		(at 370.84 252.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc538e9f-6db9-4172-8f3c-faa40613894a")
 	)
 	(junction
 		(at 233.68 219.71)
@@ -8434,6 +8884,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2ad9be1-7044-4d03-9fc1-caeb2c884a72")
+	)
+	(junction
+		(at 326.39 217.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e46ef1e8-bc09-4a1a-9744-3a50da2f25e0")
 	)
 	(junction
 		(at 401.32 293.37)
@@ -8458,6 +8914,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6145f5b-6f0a-4b6c-965d-d72d6c4313be")
+	)
+	(junction
+		(at 321.31 275.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f61e7072-1020-4a2d-90d5-7cf8f624527a")
+	)
+	(junction
+		(at 370.84 297.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9d4044a-2b51-4ac7-b503-e6ce59609b67")
 	)
 	(junction
 		(at 401.32 297.18)
@@ -8809,7 +9277,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 278.13) (xy 373.38 278.13)
+			(xy 309.88 278.13) (xy 318.77 278.13)
 		)
 		(stroke
 			(width 0)
@@ -8846,6 +9314,26 @@
 			(type default)
 		)
 		(uuid "0ae31a5e-6b03-4cf9-af4d-32006bea9bdb")
+	)
+	(wire
+		(pts
+			(xy 318.77 223.52) (xy 318.77 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b48ae65-cce4-4408-8b60-6bea1a1ce183")
+	)
+	(wire
+		(pts
+			(xy 318.77 237.49) (xy 318.77 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bb1c825-ff18-4596-ae60-b207eb45e8a3")
 	)
 	(wire
 		(pts
@@ -8906,6 +9394,16 @@
 			(type default)
 		)
 		(uuid "0e413780-9359-44bc-900b-9a884a9e8e06")
+	)
+	(wire
+		(pts
+			(xy 321.31 181.61) (xy 321.31 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f2bca5b-9774-4870-a852-ce943032d359")
 	)
 	(wire
 		(pts
@@ -8989,6 +9487,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 227.33) (xy 328.93 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14ab771b-4197-406d-9fad-d31ada8f28ed")
+	)
+	(wire
+		(pts
 			(xy 345.44 111.76) (xy 336.55 111.76)
 		)
 		(stroke
@@ -9009,6 +9517,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 264.16) (xy 318.77 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16a18807-34e9-40f5-ac7f-8fddf3e49ae5")
+	)
+	(wire
+		(pts
 			(xy 383.54 336.55) (xy 383.54 335.28)
 		)
 		(stroke
@@ -9016,6 +9534,16 @@
 			(type default)
 		)
 		(uuid "16b438ec-43f1-49f8-afb8-bea0d95702e7")
+	)
+	(wire
+		(pts
+			(xy 318.77 267.97) (xy 373.38 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "176aa8d5-a048-41af-90a4-d19a3f13979e")
 	)
 	(wire
 		(pts
@@ -9089,6 +9617,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 325.12) (xy 321.31 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cd73fbb-ecce-4b84-8e46-f934a7207216")
+	)
+	(wire
+		(pts
 			(xy 243.84 226.06) (xy 243.84 222.25)
 		)
 		(stroke
@@ -9149,7 +9687,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 195.58) (xy 328.93 195.58)
+			(xy 309.88 195.58) (xy 318.77 195.58)
 		)
 		(stroke
 			(width 0)
@@ -9199,7 +9737,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 267.97) (xy 373.38 267.97)
+			(xy 309.88 267.97) (xy 318.77 267.97)
 		)
 		(stroke
 			(width 0)
@@ -9309,7 +9847,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 321.31) (xy 373.38 321.31)
+			(xy 309.88 321.31) (xy 318.77 321.31)
 		)
 		(stroke
 			(width 0)
@@ -9399,6 +9937,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 307.34) (xy 318.77 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35f1e039-0619-4ff2-a3da-02ef20c127ed")
+	)
+	(wire
+		(pts
 			(xy 254 148.59) (xy 254 146.05)
 		)
 		(stroke
@@ -9446,6 +9994,16 @@
 			(type default)
 		)
 		(uuid "38f3e2dd-3fc5-4b28-b45e-1771f485645b")
+	)
+	(wire
+		(pts
+			(xy 321.31 241.3) (xy 321.31 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "394e8804-ae3e-4459-84f9-8c739092275a")
 	)
 	(wire
 		(pts
@@ -9759,6 +10317,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 321.31) (xy 373.38 321.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55dcff74-dcda-43ae-a3ec-1c876da5f0ac")
+	)
+	(wire
+		(pts
 			(xy 339.09 223.52) (xy 339.09 224.79)
 		)
 		(stroke
@@ -9766,6 +10334,16 @@
 			(type default)
 		)
 		(uuid "560c8a99-66ed-4923-b0e3-2b4a28a8b236")
+	)
+	(wire
+		(pts
+			(xy 321.31 318.77) (xy 375.92 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574c92bb-aa63-436d-8919-f773d2548cc2")
 	)
 	(wire
 		(pts
@@ -9949,7 +10527,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 234.95) (xy 331.47 234.95)
+			(xy 309.88 234.95) (xy 321.31 234.95)
 		)
 		(stroke
 			(width 0)
@@ -10037,6 +10615,26 @@
 		)
 		(uuid "63b645ee-2408-4c53-a8e4-292c31273617")
 	)
+	(wire
+		(pts
+			(xy 321.31 313.69) (xy 375.92 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641ce373-dd58-41d7-b162-0eaa4930db44")
+	)
+	(wire
+		(pts
+			(xy 321.31 193.04) (xy 331.47 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64b707da-5469-440b-b842-2735a4b46baa")
+	)
 	(bus
 		(pts
 			(xy 142.24 171.45) (xy 144.78 171.45)
@@ -10079,7 +10677,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 224.79) (xy 326.39 213.36)
+			(xy 326.39 224.79) (xy 326.39 217.17)
 		)
 		(stroke
 			(width 0)
@@ -10129,6 +10727,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 275.59) (xy 375.92 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3d6659-36bb-4321-ae3d-e02a225a3fc0")
+	)
+	(wire
+		(pts
 			(xy 335.28 232.41) (xy 335.28 233.68)
 		)
 		(stroke
@@ -10146,6 +10754,16 @@
 			(type default)
 		)
 		(uuid "6b1441ea-899a-43c3-b0ca-1a6945f82d39")
+	)
+	(wire
+		(pts
+			(xy 318.77 278.13) (xy 373.38 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bfc286b-499b-4a18-ab0f-224c3b6787a0")
 	)
 	(wire
 		(pts
@@ -10219,7 +10837,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 186.69) (xy 227.33 186.69)
+			(xy 176.53 186.69) (xy 199.39 186.69)
 		)
 		(stroke
 			(width 0)
@@ -10359,7 +10977,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 184.15) (xy 224.79 184.15)
+			(xy 176.53 184.15) (xy 199.39 184.15)
 		)
 		(stroke
 			(width 0)
@@ -10659,6 +11277,26 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 278.13) (xy 318.77 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8801e07c-0317-4555-93af-acf3e0663765")
+	)
+	(wire
+		(pts
+			(xy 326.39 217.17) (xy 326.39 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8861d1ca-13d3-4262-ac5e-6968a2f0a0d4")
+	)
+	(wire
+		(pts
 			(xy 355.6 73.66) (xy 360.68 73.66)
 		)
 		(stroke
@@ -10686,6 +11324,16 @@
 			(type default)
 		)
 		(uuid "8a093ebe-e223-4771-8672-f961e82d1fb9")
+	)
+	(wire
+		(pts
+			(xy 318.77 311.15) (xy 373.38 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b587cc8-3ada-49ac-84e4-586f8d3397e3")
 	)
 	(wire
 		(pts
@@ -10826,6 +11474,26 @@
 			(type default)
 		)
 		(uuid "940be6f7-36a9-45e0-ab6e-6eec0c81dece")
+	)
+	(wire
+		(pts
+			(xy 318.77 237.49) (xy 328.93 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95cf2972-14e3-48e9-92dd-a3cffa1e10ee")
+	)
+	(wire
+		(pts
+			(xy 321.31 307.34) (xy 321.31 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95f4b498-1e0c-4637-98f5-24805c9295b1")
 	)
 	(wire
 		(pts
@@ -10989,6 +11657,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 184.15) (xy 224.79 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b7edec8-338b-4659-aaf0-dd27dd5e341e")
+	)
+	(wire
+		(pts
 			(xy 287.02 72.39) (xy 292.1 72.39)
 		)
 		(stroke
@@ -11026,6 +11704,16 @@
 			(type default)
 		)
 		(uuid "9caa18aa-1705-496a-b238-d406a40ef28c")
+	)
+	(wire
+		(pts
+			(xy 321.31 264.16) (xy 321.31 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cb16ff1-6676-4c90-9708-49d3ac60dd59")
 	)
 	(wire
 		(pts
@@ -11189,6 +11877,16 @@
 	)
 	(wire
 		(pts
+			(xy 374.65 97.79) (xy 374.65 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a699ed9d-0841-4e86-bd0e-9a0d28ac29c0")
+	)
+	(wire
+		(pts
 			(xy 147.32 194.31) (xy 156.21 194.31)
 		)
 		(stroke
@@ -11269,6 +11967,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 223.52) (xy 321.31 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aad0e8a1-4360-4a23-a150-ba8e78fe2567")
+	)
+	(wire
+		(pts
 			(xy 312.42 88.9) (xy 312.42 83.82)
 		)
 		(stroke
@@ -11299,7 +12007,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 270.51) (xy 375.92 270.51)
+			(xy 309.88 270.51) (xy 321.31 270.51)
 		)
 		(stroke
 			(width 0)
@@ -11359,7 +12067,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 313.69) (xy 375.92 313.69)
+			(xy 309.88 313.69) (xy 321.31 313.69)
 		)
 		(stroke
 			(width 0)
@@ -11409,6 +12117,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 195.58) (xy 318.77 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b506f75d-7945-4588-992f-2ab3a5e822f3")
+	)
+	(wire
+		(pts
 			(xy 383.54 297.18) (xy 401.32 297.18)
 		)
 		(stroke
@@ -11426,6 +12144,16 @@
 			(type default)
 		)
 		(uuid "b66e8378-3be8-421e-bf0e-2dda097cc177")
+	)
+	(wire
+		(pts
+			(xy 321.31 199.39) (xy 321.31 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b74e2320-6e3d-4cc3-9ac7-f19dac6fad8e")
 	)
 	(wire
 		(pts
@@ -11729,6 +12457,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 185.42) (xy 328.93 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7a37141-a50b-48b5-9ab4-1b9eb23a98a0")
+	)
+	(wire
+		(pts
 			(xy 353.06 162.56) (xy 353.06 170.18)
 		)
 		(stroke
@@ -11789,13 +12527,23 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 311.15) (xy 373.38 311.15)
+			(xy 309.88 311.15) (xy 318.77 311.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d0805850-4d54-4b5c-9b44-b04872717336")
+	)
+	(wire
+		(pts
+			(xy 321.31 229.87) (xy 331.47 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0a85338-8cae-4a7d-a203-c5add1c87ef4")
 	)
 	(wire
 		(pts
@@ -11809,13 +12557,23 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 187.96) (xy 331.47 187.96)
+			(xy 309.88 187.96) (xy 321.31 187.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d134cc74-d9d0-47e3-879f-095d8b5f5490")
+	)
+	(wire
+		(pts
+			(xy 318.77 321.31) (xy 318.77 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d18c390d-356d-4bcf-8692-00aea30d6f4d")
 	)
 	(wire
 		(pts
@@ -11836,6 +12594,16 @@
 			(type default)
 		)
 		(uuid "d34a0140-73ca-415d-8403-2f53c9bdf431")
+	)
+	(wire
+		(pts
+			(xy 318.77 195.58) (xy 328.93 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d364c982-c1db-40a4-99cd-fbee7e39ea2d")
 	)
 	(wire
 		(pts
@@ -11959,6 +12727,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 234.95) (xy 331.47 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db730c2b-365d-4772-a56e-018bd02a2868")
+	)
+	(wire
+		(pts
 			(xy 255.27 177.8) (xy 255.27 179.07)
 		)
 		(stroke
@@ -11979,13 +12757,23 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 229.87) (xy 331.47 229.87)
+			(xy 309.88 229.87) (xy 321.31 229.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "de5c75a5-7b12-4051-ad17-6b2b1cc73cee")
+	)
+	(wire
+		(pts
+			(xy 321.31 270.51) (xy 375.92 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0844705-ab67-4e22-a999-275620fd4fb3")
 	)
 	(wire
 		(pts
@@ -12039,7 +12827,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 227.33) (xy 328.93 227.33)
+			(xy 309.88 227.33) (xy 318.77 227.33)
 		)
 		(stroke
 			(width 0)
@@ -12099,6 +12887,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 194.31) (xy 199.39 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e430ee05-8aef-4c71-8ff2-f1cbfa99602e")
+	)
+	(wire
+		(pts
 			(xy 360.68 83.82) (xy 355.6 83.82)
 		)
 		(stroke
@@ -12139,7 +12937,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 185.42) (xy 328.93 185.42)
+			(xy 309.88 185.42) (xy 318.77 185.42)
 		)
 		(stroke
 			(width 0)
@@ -12149,13 +12947,23 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 318.77) (xy 375.92 318.77)
+			(xy 309.88 318.77) (xy 321.31 318.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e6714288-9437-457c-8e92-22401474840a")
+	)
+	(wire
+		(pts
+			(xy 199.39 186.69) (xy 227.33 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a9448f-ff8c-4dcd-9483-0d8e2876ff6e")
 	)
 	(wire
 		(pts
@@ -12179,6 +12987,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 187.96) (xy 331.47 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e879af18-00ee-433f-959c-f24f8ebf4b21")
+	)
+	(wire
+		(pts
 			(xy 383.54 264.16) (xy 383.54 265.43)
 		)
 		(stroke
@@ -12189,7 +13007,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 193.04) (xy 331.47 193.04)
+			(xy 309.88 193.04) (xy 321.31 193.04)
 		)
 		(stroke
 			(width 0)
@@ -12216,6 +13034,16 @@
 			(type default)
 		)
 		(uuid "e9062dbc-4fca-4a95-9282-d3b2a064a26c")
+	)
+	(wire
+		(pts
+			(xy 374.65 99.06) (xy 378.46 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9178954-3311-47e2-848f-612d0b67666c")
 	)
 	(wire
 		(pts
@@ -12369,7 +13197,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 275.59) (xy 375.92 275.59)
+			(xy 309.88 275.59) (xy 321.31 275.59)
 		)
 		(stroke
 			(width 0)
@@ -12559,7 +13387,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 237.49) (xy 328.93 237.49)
+			(xy 309.88 237.49) (xy 318.77 237.49)
 		)
 		(stroke
 			(width 0)
@@ -12649,6 +13477,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 181.61) (xy 318.77 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feaaff2d-f618-4e34-964b-9eac368f5a6c")
+	)
+	(wire
+		(pts
 			(xy 323.85 139.7) (xy 323.85 140.97)
 		)
 		(stroke
@@ -12666,6 +13504,16 @@
 			(type default)
 		)
 		(uuid "ff9b9a01-efcd-466b-a45c-bd38c6b48c66")
+	)
+	(wire
+		(pts
+			(xy 321.31 281.94) (xy 321.31 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffd42140-5462-4ce9-aad7-950db3758c33")
 	)
 	(image
 		(at 195.58 234.95)
@@ -13512,6 +14360,140 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "C125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 326.39 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "021020ea-40c3-48e0-87e9-24ff9b16f8cb")
+		(property "Reference" "DR1"
+			(at 328.93 165.6079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 328.93 168.1479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40d13f7f-6b85-4cc2-9d7a-9b36799ba863")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR1")
 					(unit 1)
 				)
 			)
@@ -14763,6 +15745,141 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 383.54 316.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "126629a6-43e0-41f4-96ef-1ed37e257d11")
+		(property "Reference" "PGND5"
+			(at 388.62 314.9599 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 388.62 316.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 383.54 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a2540a5-ab89-4601-af1f-7914c20d89ee")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PGND5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-capacitors:CER_100nF_100V_X7R_0603")
 		(at 356.87 195.58 0)
 		(unit 1)
@@ -15757,6 +16874,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 325.12 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b1196ec-c754-460e-882f-eea67cab68db")
+		(property "Reference" "G8"
+			(at 319.786 329.946 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 316.23 327.1521 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a40e9d3d-adc2-409d-9a32-a497129d7118")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-resistors:R_10k_1%_0402")
 		(at 259.08 184.15 90)
 		(unit 1)
@@ -15887,6 +17138,275 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 339.09 232.41 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d5c825b-3324-488c-82e9-c4e82e0bacb0")
+		(property "Reference" "PGND3"
+			(at 344.17 231.1399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 344.17 232.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 339.09 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65068768-a2a2-4ca5-9e15-352f5638a60b")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PGND3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fc4708e-c0fa-4309-b904-17d1fd23682b")
+		(property "Reference" "G5"
+			(at 317.754 259.334 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 321.31 262.1279 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8289f38-c426-4cd5-a449-f1d10b726a49")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G5")
 					(unit 1)
 				)
 			)
@@ -16067,6 +17587,116 @@
 		)
 	)
 	(symbol
+		(lib_id "antmicro-lib:+3V3")
+		(at 374.65 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "264d4d96-a735-4071-83c9-3dc24bb7071f")
+		(property "Reference" "#PWR089"
+			(at 389.89 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "+3V3_POE"
+			(at 374.65 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 389.89 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 389.89 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 374.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 389.89 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 389.89 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "b64ce05e-bb84-4b59-a2a9-afe71057971e")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "#PWR089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-protection:TVS_93.6V_4.3A_DO214AC_SZ1SMA58CAT3G")
 		(at 393.7 321.31 270)
 		(unit 1)
@@ -16196,6 +17826,141 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 339.09 190.5 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26c1c3fe-3bbb-414f-8e05-19703ab786c9")
+		(property "Reference" "PGND2"
+			(at 344.17 189.2299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 344.17 190.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 339.09 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f861d336-1c4e-4c18-af20-89033d3b932d")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PGND2")
 					(unit 1)
 				)
 			)
@@ -16448,6 +18213,141 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 383.54 273.05 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2884fafd-4124-46ba-a10e-d9e98921806f")
+		(property "Reference" "PGND4"
+			(at 388.62 271.7799 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 388.62 273.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 383.54 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75e035cf-4a50-4c1f-bbc8-e0767d92e90b")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PGND4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 314.96 151.13 0)
 		(unit 1)
@@ -16519,6 +18419,140 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "#PWR0143")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29527522-f9e9-4fd2-a903-f1ad0c1b2d0e")
+		(property "Reference" "S3"
+			(at 320.294 218.694 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 323.85 221.4879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "286ea642-7c0a-4af9-81e6-e3f352c0ba7b")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S3")
 					(unit 1)
 				)
 			)
@@ -16881,6 +18915,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3635b18c-bda0-4a66-ac56-c07fc65dbe80")
+		(property "Reference" "S5"
+			(at 320.294 259.334 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 323.85 262.1279 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc99dcb7-d228-4b6a-b66e-6244c59bd393")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-transistors:N-CH_100V_30A_LFPAK33_PSMN040-100MSEX")
 		(at 336.55 204.47 0)
 		(mirror x)
@@ -17022,6 +19190,138 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 326.39 217.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a900ad6-f135-4f08-bd26-e17dba190171")
+		(property "Reference" "DR3"
+			(at 323.088 212.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 323.088 214.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 326.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c76bf7fa-e1fd-4e24-9e4f-f7b49d2caee8")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR3")
 					(unit 1)
 				)
 			)
@@ -19064,6 +21364,274 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 241.3 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "498eccb6-9a55-48fc-a962-d632134225c1")
+		(property "Reference" "S4"
+			(at 322.326 246.126 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 318.77 243.3321 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a6bca1a-3d6d-4cfd-9cea-e565955147f3")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c287c02-914e-4d61-a966-e44544168c50")
+		(property "Reference" "G3"
+			(at 317.754 218.694 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 321.31 221.4879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8e0166e-b515-4b65-894c-09ada4bd6600")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "antmicro-lib:+3V3")
 		(at 157.48 158.75 0)
 		(unit 1)
@@ -20416,6 +22984,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 378.46 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d15e31e-a18e-4def-b1f1-42c421f64396")
+		(property "Reference" "#PWR0270"
+			(at 378.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PGND"
+			(at 378.714 109.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6efd5505-7ef9-4c72-b871-5be98ba08618")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "#PWR0270")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-resistors:R_0R2_1%_1210")
 		(at 383.54 271.78 90)
 		(unit 1)
@@ -20547,6 +23192,140 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "R71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 199.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63223f70-0c80-4802-8667-8b5f6cf04874")
+		(property "Reference" "S2"
+			(at 323.596 201.676 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 318.77 201.4221 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f2df426-5331-4229-8654-d51270724496")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -21416,6 +24195,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 281.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70d33aff-f1f8-4529-8347-74c2e3699674")
+		(property "Reference" "G6"
+			(at 319.786 286.766 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 316.23 283.9721 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "730945a7-5a4b-4129-825c-c1a773556742")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-dcdc:POE_PSE_90W_56-QFN_8MM_Si3474B-A01-IMR")
 		(at 248.92 193.04 0)
 		(unit 1)
@@ -21858,6 +24771,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 326.39 252.73 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "751dfa6b-df09-4520-a977-dca483fb7d38")
+		(property "Reference" "DR4"
+			(at 328.93 254.7619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 328.93 257.3019 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 326.39 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc49762f-d2e3-4728-9af7-020f6586b3aa")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-capacitors:CER_10nF_100V_X7R_0603")
 		(at 292.1 77.47 0)
 		(unit 1)
@@ -22126,6 +25173,272 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 370.84 293.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d1391f4-8256-425c-93f8-904308de9423")
+		(property "Reference" "DR6"
+			(at 367.538 288.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 367.538 290.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 370.84 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef42400e-6f9a-4ccb-98a1-d31da41f65d6")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 199.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d6d43ca-1d63-4591-a6ea-6e77c00a5d8a")
+		(property "Reference" "G2"
+			(at 316.738 201.676 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 316.23 201.4221 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6e743b8-3e27-4764-b4f8-6e0b6b53fef5")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G2")
 					(unit 1)
 				)
 			)
@@ -22676,6 +25989,138 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 326.39 210.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8cae1d5c-52cc-41d7-9715-b5e74960240a")
+		(property "Reference" "DR2"
+			(at 323.088 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 323.088 208.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 326.39 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93c934f1-d7b9-4605-b7a4-ac6283a0d641")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 323.85 151.13 0)
 		(unit 1)
@@ -22747,6 +26192,137 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "#PWR0147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 370.84 297.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ef256ac-8859-4767-9226-3824c33eee78")
+		(property "Reference" "DR7"
+			(at 364.49 297.434 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 365.76 297.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 370.84 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f091ab30-9c5c-4f9b-b876-0d52ddac6eba")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR7")
 					(unit 1)
 				)
 			)
@@ -22934,6 +26510,274 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "#PWR0246")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 370.84 252.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9726644f-532a-4aca-8830-51fcfc23848b")
+		(property "Reference" "DR5"
+			(at 373.38 248.1579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 373.38 250.6979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 370.84 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82fb1ac3-8424-4e0f-8325-25ab7869ef54")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1.5MM_0.7MM_TH")
+		(at 370.84 336.55 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98ce01b4-f5e3-42e3-94b1-570ed02b1378")
+		(property "Reference" "DR8"
+			(at 373.38 338.5819 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP 1.5mm"
+			(at 373.38 341.1219 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1.5MM_0.7MM_TH"
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 370.84 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40dfc0c3-c1d2-49f6-ab54-080ae39b01de")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "DR8")
 					(unit 1)
 				)
 			)
@@ -23224,6 +27068,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 199.39 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a629693-2cf2-487d-8e65-a429794fa92d")
+		(property "Reference" "PSCL1"
+			(at 199.39 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 201.93 182.1179 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 199.39 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7b8457b-1da5-461b-94a3-1d705c636c50")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PSCL1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-protection:TVS_93.6V_4.3A_DO214AC_SZ1SMA58CAT3G")
 		(at 349.25 195.58 270)
 		(unit 1)
@@ -23430,6 +27408,140 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_2.5MM_1.2MM_TH")
+		(at 378.46 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9eeda546-bf11-4237-9d94-2d07f491e6ac")
+		(property "Reference" "3V3P1"
+			(at 381 94.4879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 2.5mm"
+			(at 381 97.0279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D2.5mm_Drill1.2mm"
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_2.5MM_1.2MM_TH"
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 378.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9e8032b-503b-43ce-ac66-68723c20d74c")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "3V3P1")
 					(unit 1)
 				)
 			)
@@ -24906,6 +29018,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba1b96c4-f5da-437a-be16-990a3882e2fe")
+		(property "Reference" "S1"
+			(at 320.294 176.784 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 323.85 179.5779 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c624328e-58b2-4d79-83c8-1571b5a2b779")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-protection:TVS_93.6V_4.3A_DO214AC_SZ1SMA58CAT3G")
 		(at 438.15 294.64 270)
 		(unit 1)
@@ -25525,6 +29771,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 325.12 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c33de631-e1c9-4cf4-a27a-28419cea00f3")
+		(property "Reference" "S8"
+			(at 322.326 329.946 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 318.77 327.1521 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c4a971f-8ad4-4aba-9449-a6e9e9d12936")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-capacitors:CER_100nF_50V_X7R_0402")
 		(at 302.26 95.25 0)
 		(unit 1)
@@ -25655,6 +30035,274 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "C123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 241.3 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5c55486-0dbd-425e-b068-53d5614d9256")
+		(property "Reference" "G4"
+			(at 319.786 246.126 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 316.23 243.3321 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb5e11c6-cef4-4ec0-a810-2217a4b2bf0d")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7c0223e-73b0-4bcf-b417-ca7a8f4f5fc7")
+		(property "Reference" "G1"
+			(at 317.754 176.784 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 321.31 179.5779 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d15000f0-072b-4424-bb8d-75799d620792")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G1")
 					(unit 1)
 				)
 			)
@@ -28291,6 +32939,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 318.77 307.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4f0a7ed-6f42-4b47-bf62-559b77065ff0")
+		(property "Reference" "G7"
+			(at 317.754 302.514 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 321.31 305.3079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 318.77 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43e64f5a-ab0c-4c04-813f-b75e539178cf")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "G7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-capacitors:CER_100nF_100V_X7R_0603")
 		(at 353.06 158.75 0)
 		(unit 1)
@@ -28427,6 +33209,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 199.39 194.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6898ee1-3438-48a3-af11-3f32f31d147c")
+		(property "Reference" "PSDA1"
+			(at 199.39 199.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 196.85 196.3421 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 199.39 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7ddd060-88f2-4d10-8eb4-66ccd5f907da")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PSDA1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "andium-resistors:R_10k_1%_0402")
 		(at 243.84 231.14 90)
 		(unit 1)
@@ -28557,6 +33473,140 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "R99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 281.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e769bb96-bc64-4cd3-b85b-26f598d446ff")
+		(property "Reference" "S6"
+			(at 322.326 286.766 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 318.77 283.9721 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eed2160f-e92e-45ed-90ed-727cadcb43cc")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S6")
 					(unit 1)
 				)
 			)
@@ -29617,6 +34667,140 @@
 		)
 	)
 	(symbol
+		(lib_id "andium-connectors:TP_1MM_0.5MM_TH")
+		(at 321.31 307.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f22dacfa-e58c-4909-9b45-480656987121")
+		(property "Reference" "S7"
+			(at 320.294 302.514 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 1mm"
+			(at 323.85 305.3079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_1MM_0.5MM_TH"
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 321.31 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c96aabda-8ca8-4350-a2f3-487732373633")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "S7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "antmicro-lib:+3V3")
 		(at 262.89 177.8 0)
 		(unit 1)
@@ -29857,6 +35041,140 @@
 			(project "poe-nrf-sentry"
 				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "andium-connectors:TP_2.5MM_1.2MM_TH")
+		(at 378.46 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f7aaf79b-5d71-4037-a778-46142037cb1f")
+		(property "Reference" "PGND6"
+			(at 381 100.8379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP 2.5mm"
+			(at 381 103.3779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "andium-connectors:TestPoint_THTPad_D2.5mm_Drill1.2mm"
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TP_2.5MM_1.2MM_TH"
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Substitute" "ASK"
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPN" ""
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Verified" "NO"
+			(at 378.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e07499ea-1290-439f-97da-e57f0970963b")
+		)
+		(instances
+			(project "poe-nrf-sentry"
+				(path "/b1cff413-89c4-4f13-9638-ac703f47b9c7/216dd09c-aa8a-4d7f-bd87-dce54985d181"
+					(reference "PGND6")
 					(unit 1)
 				)
 			)
